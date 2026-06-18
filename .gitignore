@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+.streamlit/
+
+*.docx
+*.pdf
+*.txt
+
+.idea/
+
+.vscode/
+
+.DS_Store
